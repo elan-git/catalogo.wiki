@@ -12,5 +12,5 @@
 ---
 
 ### ℹ️ Sobre a Disciplina
-* **Turma:** 2026
-* **Total de Projetos:** 50
+* **Turma 1:** 2026.2
+* **Total de Projetos:** 34
