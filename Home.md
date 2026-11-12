@@ -1,6 +1,6 @@
 # 📚 Catálogo de Manuais de Software
 
-Bem-vindo ao catálogo oficial da turma. Aqui você encontra a documentação completa dos **50 softwares** desenvolvidos pelos alunos da disciplina.
+Bem-vindo ao catálogo oficial da turma. Aqui você encontra a documentação completa dos **34 softwares** implantados pelos alunos da disciplina.
 
 **Navegação Rápida:** [A – F](#a--f) • [G – M](#g--m) • [N – S](#n--s) • [T – Z](#t--z)
 
